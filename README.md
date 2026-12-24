@@ -17,14 +17,14 @@ Build tools for Nintendo 3DS homebrew, a Rust version of [3dstools](https://gith
 
 ## Install
 
-You need [rustup](https://rustup.rs), which reads `rust-toolchain.toml`.
+You need [rustup](https://rustup.rs/). It reads `rust-toolchain.toml` and installs the toolchain that the project names.
 
 ```sh
-# puts the four programs into target/release
-cargo build --release
+# the four programs, into ~/.cargo/bin
+cargo install --locked --git https://github.com/homebrew-oxide/3dstools-oxide tools3ds
 ```
 
-To use them in a build that calls the originals, put `target/release` in front of `PATH`.
+If devkitPro is installed, put `~/.cargo/bin` before `/opt/devkitpro/tools/bin` in `PATH`.
 
 ## Quick start
 
