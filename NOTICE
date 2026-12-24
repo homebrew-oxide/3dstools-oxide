@@ -1,0 +1,8 @@
+3dstools-oxide is a Rust version of the programs of 3dstools.
+
+Upstream: https://github.com/devkitPro/3dstools
+Compared with commit: 718d6f2330dbef9dd5726573392425dcbd451677
+
+The upstream repository states no license, so no code from it is used. The
+programs are written from the public descriptions of the file formats and from
+the behavior of the original programs.
